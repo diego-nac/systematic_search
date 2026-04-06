@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.pyc
+*.egg-info/
+
+*,jsonl
+# uv
+.python-version
+
+# Data output
+data/
+
+# Jupyter
+journals/data/
+.ipynb_checkpoints/
+
+# Env
+.env
+*.ipynb
+# IDE
+.vscode/
+.idea/
+
+.claude/

@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 15 .venv/bin/python -c ':*)",
+      "Bash(.venv/bin/python -c ':*)",
+      "Bash(.venv/bin/python -m jupyter --version)",
+      "Bash(.venv/bin/python -c \"import nbformat, nbconvert; print\\('nbformat+nbconvert OK'\\)\")",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(uv add:*)",
+      "Bash(.venv/bin/python)",
+      "Bash(curl -sv --max-time 15 \"https://export.arxiv.org/api/query?search_query=all:rag&max_results=1\")",
+      "Bash(curl -sv --max-time 10 \"https://arxiv.org\")",
+      "Bash(curl -sv --max-time 10 \"https://api.semanticscholar.org/graph/v1/paper/search?query=rag&limit=1&fields=title\")",
+      "Bash(python -c \"import urllib.request; r = urllib.request.urlopen\\('https://export.arxiv.org/api/query?search_query=all:rag&max_results=1', timeout=10\\); print\\(r.read\\(200\\)\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(uv run python -c ':*)",
+      "Bash(curl -s --max-time 10 \"https://api.semanticscholar.org/graph/v1/paper/search?query=rag&limit=3&fields=title\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(p['title']\\) for p in d.get\\('data',[]\\)]\")",
+      "Bash(curl -s --max-time 10 \"https://export.arxiv.org/api/query?search_query=all:rag&max_results=1\")",
+      "Bash(curl -s --max-time 15 \"https://export.arxiv.org/api/query?search_query=all:rag&max_results=1\")",
+      "Bash(uv run:*)",
+      "Bash(pip install:*)",
+      "Bash(ls data/capes_*)",
+      "Bash(sudo apt-get:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s https://raw.githubusercontent.com/sarperavci/GoogleRecaptchaBypass/main/RecaptchaSolver.py)",
+      "Bash(uv pip:*)",
+      "Bash(grep -E \"Installed|error|warning: \\\\`VIRTUAL\")",
+      "Bash(.venv/bin/python -m pip install pyaudioop)",
+      "Bash(uv remove:*)",
+      "Bash(ffmpeg -version)"
+    ]
+  }
+}
