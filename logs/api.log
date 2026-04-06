@@ -1,0 +1,10 @@
+⚠️ Erro ao importar ArXivScraper: No module named 'qualis_capes'
+⚠️ Erro ao importar IEEScraper: cannot import name 'IEEScraper' from 'src.journals.ieee' (/code/ufc/systematic search/src/journals/ieee.py)
+⚠️ Erro ao importar SemanticScholarScraper: No module named 'qualis_capes'
+⚠️ Erro ao importar CapesScraper: No module named 'qualis_capes'
+INFO:     Started server process [106347]
+INFO:     Waiting for application startup.
+2026-04-05 21:47:52,159 - backend.app.main - INFO - 🚀 Starting Systematic Search API...
+2026-04-05 21:47:52,162 - backend.app.main - INFO - ✅ Database initialized
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

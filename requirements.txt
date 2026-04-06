@@ -1,0 +1,25 @@
+# Core - Existing
+arxiv>=2.4.1
+beautifulsoup4>=4.14.3
+lxml>=6.0.2
+playwright>=1.58.0
+requests>=2.31.0
+pydantic-settings>=2.0.0
+cloudscraper>=1.2.71
+nest-asyncio>=1.6.0
+
+# Backend - FastAPI
+fastapi>=0.104.0
+uvicorn>=0.24.0
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# Frontend - Streamlit
+streamlit>=1.32.0
+pandas>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0

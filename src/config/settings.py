@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     # Playwright (browser-based scrapers)
-    HEADLESS: bool = False
+    HEADLESS: bool = True
     BROWSER_TIMEOUT: int = (
         60000  # Increased from 30s to 60s for slow sites like Springer
     )
